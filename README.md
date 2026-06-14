@@ -94,3 +94,15 @@ plots than this to mean much (and restraint shows nothing here: the public sampl
 already-correct control plots), so reason about what your confidence *should* represent rather than
 maximizing the number on this sample. Your real grade uses a larger hidden set, so don't overfit to
 these few. The contract spec is in `CONTRACT.md`.
+
+
+# AI Transcripts
+
+## Claude.ai — main development conversation
+https://claude.ai/share/c752f62f-a263-40d8-b023-f1ae5f511d69
+
+This conversation covers the full development process:
+- Understanding the problem and data
+- Building the cross-correlation pipeline
+- Debugging the backwards calibration (Spearman=-0.655 → +0.555)
+- Testing generalisation on both villages
